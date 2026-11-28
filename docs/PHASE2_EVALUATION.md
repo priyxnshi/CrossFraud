@@ -38,6 +38,6 @@ The rule thresholds are fixed heuristics. Model thresholds maximize F1 on valida
 
 The messaging rule fired on zero of the two-message test prefixes. At its validation threshold the model flagged four scams and missed eight. It flagged one of six hand-written scams and one of seven benign probes. The strict messaging test retained just 22 conversations after split and duplicate filtering, so its perfect ranking on that test is especially fragile. The payment rule had the highest F1 at these operating points. Logistic regression had the highest payment average precision and the forest generated the fewest false alerts. These results describe synthetic behavior only. The modality test cohorts differ, so comparing rows across modalities cannot establish the incremental value of combining evidence.
 
-## Phase 3 proposed work
+## Phase 3 follow-up
 
-After explicit approval, build ambiguity-aware matching with auditable evidence, configurable tolerances and abstention. Evaluate link accuracy, no-message fraud, missing evidence and ambiguous cases. Compare messaging-only, payment-only, rule matching and combined alerts on a common held-out event timeline, then report alert coverage, false alerts and warning lead time. Phase 2 scores are separate and do not establish a cross-platform or early-warning benefit.
+Phase 3 has since been completed; see the [Phase 3 report](../README_PHASE3.md) for ambiguity-aware matching and common-timeline evaluation. The Phase 2 metrics above remain separate-model results and do not, by themselves, establish a cross-platform or early-warning benefit.

@@ -1,13 +1,13 @@
 # Project audit and progress
 
-| Component | As found | Phase 1 status |
+| Component | As found | Phase 1 outcome at sign-off |
 | --- | --- | --- |
 | Repository | Source project nested one level below workspace root. Git metadata unavailable in both locations. Python 3.10 project environment available. | Existing source and legacy data/models retained. |
 | Data and schemas | CSV observations and simulation truth, generated SQLite and processed data. Raw observations carried labels. A partial profile schema and an import of a missing demographics module prevented generation. | Separate observation, normalized, profile and truth layers. Seeded population and activity generation restored and expanded. |
 | Cleaning and validation | Schema, timestamp, duplicate, amount and identifier checks. No canonical cleaned layer or comprehensive truth joins. | Batch ingestion, UTC and derived fields, truth/reference validation, provenance and JSON reports. |
-| Features | Existing text, conversation and transaction features with tests. Full-conversation aggregates require an explicit scoring cutoff for early warning. Legacy feature exports could carry labels. | Canonical feature entry point uses an observation-only allowlist and rejects invalid input. Cutoff-safe feature development remains Phase 2. |
+| Features | Existing text, conversation and transaction features with tests. Full-conversation aggregates require an explicit scoring cutoff for early warning. Legacy feature exports could carry labels. | Canonical feature entry point used an observation-only allowlist and rejected invalid input. Phase 2 subsequently added scoring-time cutoffs; see [Phase 2](../README_PHASE2.md). |
 | Models and evaluation | Existing rule signals, logistic regression, random forest, saved models, out-of-fold scores, temporal payment and scenario-held-out messaging reports. Existing metrics are tied to the old simulation. User/campaign/template isolation and subgroup evaluation are incomplete. | Existing model implementations and artifacts retained. No new training or evaluation run. Legacy training commands default to legacy data. |
-| Cross-platform and readiness | Simulation truth links and matching evidence candidates existed. No demonstrated cross-platform matcher, early-warning study, DVC pipeline or review queue. | Pending Phases 3–4. |
+| Cross-platform and readiness | At the initial audit, only simulation truth links and matching evidence candidates existed. | At phase 1 sign-off, phases 3–4 were pending. They are now documented as complete: ambiguity-aware matching, a common-timeline synthetic evaluation, local DVC and tracking, and a local review API. See [Phase 3](../README_PHASE3.md) and [Phase 4](../README_PHASE4.md). |
 
 ## Checklist
 

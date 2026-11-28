@@ -62,5 +62,3 @@ See the [data card](docs/DATA_CARD.md), [model card](docs/MODEL_CARD.md), and [r
 ## Verification notes
 
 The review tests cover valid and invalid HTTP outcomes, persisted review history, and rejection of non-synthetic reports. The pipeline check reruns the full DVC graph twice without the run cache and compares SHA-256 fingerprints for source and cleaned data, scores, models, reports, and the experiment record. The random forest uses a fixed single-worker summation order so the payment score CSV can be compared byte for byte on the same runtime.
-
-The verified seed-42 run passed ingestion with zero errors or warnings. Two uncached replays matched 30 pipeline artifacts byte for byte, and the Desktop copy matched the DVC lock. The Desktop test suite passed 107 tests, with one pandas warning in the legacy payment inference path.
